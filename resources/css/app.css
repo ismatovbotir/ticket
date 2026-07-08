@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    /* Brand palette sampled from the Ajwa logo (.claude/logo/iajwa.webp) */
+    --color-brand-50: #f7faf4;
+    --color-brand-100: #ebf2e2;
+    --color-brand-200: #d6e5c1;
+    --color-brand-300: #b9d396;
+    --color-brand-400: #9abf68;
+    --color-brand-500: #82ac48;
+    --color-brand-600: #6c8f3c;
+    --color-brand-700: #5a7535;
+    --color-brand-800: #465d27;
+    --color-brand-900: #36471e;
+    --color-brand-950: #202b12;
+}
